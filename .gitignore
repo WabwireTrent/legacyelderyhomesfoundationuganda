@@ -1,0 +1,33 @@
+# Node
+node_modules/
+.next/
+out/
+dist/
+*.tsbuildinfo
+
+# Backend / PHP
+backend/vendor/
+backend/node_modules/
+backend/.env
+backend/.env.*
+!backend/.env.example
+backend/.phpunit.cache/
+backend/storage/*.key
+backend/public/build/
+backend/public/hot
+backend/database/database.sqlite
+
+# Frontend environment
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# Test artifacts
+backend/coverage/
